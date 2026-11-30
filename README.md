@@ -210,12 +210,6 @@ soc-home-lab/
 
 ---
 
-## Disclaimer
-
-This is a personal learning lab. The FortiGate runs under a Fortinet evaluation license. All attack traffic stays inside isolated virtual networks and targets only machines I own. Do not expose this lab to the internet.
-
----
-
 ## Author
 
-Your Name | ECE student, cybersecurity | [LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)
+Mohamedov | [LinkedIn](linkedin.com/in/mohamedov) | [GitHub](github.com/0xmohamedov)
