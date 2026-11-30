@@ -212,4 +212,4 @@ soc-home-lab/
 
 ## Author
 
-Mohamedov | [LinkedIn](linkedin.com/in/mohamedov) | [GitHub](github.com/0xmohamedov)
+Mohamedov | [LinkedIn](https://linkedin.com/in/mohamedov) | [GitHub](https://github.com/0xmohamedov)
